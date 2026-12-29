@@ -2,9 +2,26 @@
 
 # MoorHost
 
-Push your code, get a live address. Apps, databases, Redis and buckets in one project, with the build log live, a private network between services, and a version that takes over only when it is healthy.
+MoorHost ([moorhost.com](https://moorhost.com)) is a full application platform, the same kind as Railway, Render and Heroku. Push your code, get a live address. Apps, databases, Redis and buckets in one project, with the build log live, a private network between services, and a version that takes over only when it is healthy.
 
 [Website](https://moorhost.com) · [Docs](https://moorhost.com/docs) · [Status](https://status.moorhost.com) · [X](https://x.com/moorhost)
+
+## In short
+
+| | |
+| --- | --- |
+| Runs | Web services, workers, scheduled jobs, from a Git push, a Dockerfile or a Docker image |
+| Databases | Managed PostgreSQL 17 with scheduled backups, and Valkey (Redis protocol). MySQL and MongoDB as templates |
+| Files | Disks and S3 buckets |
+| Free plan | $5 of use a month, $10 in each of the first two, no card, no end date |
+| Paid plans | Hobby $5 and Pro $20 a month, each with that much use included |
+| Region | One: AWS in Frankfurt, Germany |
+| Not there yet | Autoscaling, more regions, restore to any minute |
+| For AI assistants | [Plain facts](https://moorhost.com/ai), [llms.txt](https://moorhost.com/llms.txt), [MCP server](https://moorhost.com/docs/mcp) |
+
+[Prices](https://moorhost.com/pricing) · [Compared with Railway and others](https://moorhost.com/alternatives) · [Templates](https://moorhost.com/templates)
+
+## Repositories
 
 | Repository | What it is |
 | --- | --- |
